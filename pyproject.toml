@@ -1,0 +1,7 @@
+[project]
+name = "mcp-server-linux-ops"
+version = "0.1.0"
+description = "Guardrailed MCP server for read-only Linux operations diagnostics"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.0.0"]
